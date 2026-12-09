@@ -281,5 +281,9 @@
     "url": "https://codeberg.org/sm61x5-mainline/linux.git",
     "type": "git",
     "repo": "sm61x5-mainline-linux"
+  }, {
+    "url": "https://public-inbox.org/public-inbox.git",
+    "type": "git",
+    "repo": "public-inbox"
   }
 ]
