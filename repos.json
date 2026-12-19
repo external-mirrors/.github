@@ -285,5 +285,9 @@
     "url": "https://public-inbox.org/public-inbox.git",
     "type": "git",
     "repo": "public-inbox"
+  }, {
+    "url": "https://git.devuan.org/Daemonratte/gtk2-ng",
+    "type": "git",
+    "repo": "gtk2-ng"
   }
 ]
