@@ -1,8 +1,9 @@
+{"url":"https://chromium.googlesource.com/chromiumos/third_party/kernel","type":"git","repo":"chromiumos-third_party-kernel"}
+{"url":"https://gitlab.com/echo-pmos/amazon-baklava-kernel.git","type":"git","repo":"echo-pmos-amazon-baklava-kernel"}
 {"url":"https://codeberg.org/ums9230-mainline/alsa-ucm-conf.git","type":"git","repo":"ums9230-mainline-alsa-ucm-conf"}
-{"url":"https://codeberg.org/libre-tegra/firmware.git","type":"git","repo":"libre-tegra-firmware"}
-{"url":"https://git.pleroma.social/pleroma/pleroma.git","type":"git","repo":"pleroma"}
-{"url":"https://github.com/yuzu-emu-mirror/sirit.git","type":"git","repo":"yuzu-sirit","private":true,"paused":true}
-{"url":"https://gitlab.com/mediatek/genio/ubuntu-ppa/gst-plugins-bad1.0.git","type":"git","repo":"mediatek-genio-ubuntu-ppa-gst-plugins-bad1.0"}
-{"url":"https://gitlab.postmarketos.org/mt6757-mainline/linux.git","type":"git","repo":"mt6757-mainline-linux"}
-{"url":"https://codeberg.org/cabochon/u-boot","type":"git","repo":"cabochon-u-boot"}
-{"url":"https://gitlab.freedesktop.org/illwieckz/mesa.git","type":"git","repo":"mesa-illwieckz","ignore":{"tags":["R300_DRIVER_0","before_upgrade_03_01_05","blended_fountain","embedded-1-20030120","embedded-1-20030224","embedded-1-20030305","embedded-1-20030324","embedded-1-20030417","embedded-1-20030502","gliding_penguin","jump_and_click","kw-mesa-1","mesa-6_5-20060712","mesa_20050504","mesa_20050526","mesa_20050610","mesa_20050715","mesa_20060201","mesa_20060325","mesa_3_1","mesa_3_1_beta_3","mesa_3_2","mesa_3_2_1","mesa_3_2_beta_1","mesa_3_3","mesa_3_4","mesa_3_4_1","mesa_3_4_2","mesa_3_5","mesa_4_0","mesa_4_0_1","mesa_4_0_2","mesa_4_0_3","mesa_4_0_4","mesa_4_1","mesa_5_0","mesa_5_0_1","mesa_6_3","mesa_6_3_1","mesa_6_3_1_1","mesa_6_3_2","mesa_6_4","mesa_6_4_1","mesa_6_4_2","mesa_6_5","mesa_6_5_1","mesa_6_5_2","mesa_texman_20060210","noisy_cube","red_tinted_cube","rotating_gears","shimmering_gears","start","texman_0_1_20060325","texman_0_1_20060330","texman_0_1_20060621","texman_0_1_20060705","texman_0_1_pre_ttm","texmem_0_2_20060912","texmem_0_3_20060923","texmem_0_3_20060929","the_perfect_frag","trunk_20040329","unichrome-last-xinerama","vtx-0-2-21112003-freeze","vtx-0-2-24112003"]}}
+{"url":"https://gitlab.postmarketos.org/postmarketOS/boot-deploy.git","type":"git","repo":"pmos-boot-deploy"}
+{"url":"https://github.com/yuzu-emu-mirror/.github.git","type":"git","repo":"yuzu-emu-mirror-.github","private":true,"paused":true}
+{"url":"https://git.gay/Fluxcord/voice.git","type":"git","repo":"Fluxcord-voice"}
+{"url":"https://codeberg.org/libre-tegra/tegra-timings-generator.git","type":"git","repo":"libre-tegra-tegra-timings-generator"}
+{"url":"https://gitlab.postmarketos.org/postmarketOS/postmarketos-mkinitfs.git","type":"git","repo":"postmarketos-mkinitfs"}
+{"url":"https://github.com/yuzu-emu-mirror/discord-rpc.git","type":"git","repo":"yuzu-discord-rpc","private":true,"paused":true}
