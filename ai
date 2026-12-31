@@ -1,6 +1,2 @@
-{"url":"https://codeberg.org/cabochon/u-boot","type":"git","repo":"cabochon-u-boot"}
-{"url":"https://github.com/yuzu-emu-mirror/shared-hugo-scripts.git","type":"git","repo":"yuzu-shared-hugo-scripts","private":true,"paused":true}
-{"url":"https://gitlab.com/mediatek/aiot/bsp/libmpu-prebuilt.git","type":"git","repo":"mediatek-aiot-bsp-libmpu-prebuilt"}
-{"url":"https://gitlab.com/mediatek/aiot/3rd-party/linux-drivers.git","type":"git","repo":"mediatek-aiot-3rd-party-linux-drivers"}
-{"url":"https://codeberg.org/libre-tegra/u-boot.git","type":"git","repo":"libre-tegra-u-boot"}
-{"url":"https://gitlab.com/mediatek/aiot/rity/genio-stress-gpu.git","type":"git","repo":"mediatek-aiot-rity-genio-stress-gpu"}
+{"url":"https://https.git.savannah.gnu.org/git/nano.git","type":"git","repo":"nano"}
+{"url":"https://gitlab.postmarketos.org/postmarketOS/gnss-share.git","type":"git","repo":"pmos-gnss-share"}
